@@ -1,0 +1,34 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    background-color: rgb(190, 190, 209);
+    height: 400px;
+    width: 250px;
+    border-radius: 20px;
+    text-align: center;
+
+    
+}
+
+.imgg img{
+      width: 90%;
+      height: 200px;
+      object-fit: cover;
+      /* margin-left: 15px; */
+      margin-top: 10px;
+      border-radius: 20px;
+
+}
+.box h1,h3{
+    font-size: 15px;
+    line-height: 1.1;
+
+}
+.box h3{
+    font-size: 15px;
+    padding-top: 20px;
+
+}
